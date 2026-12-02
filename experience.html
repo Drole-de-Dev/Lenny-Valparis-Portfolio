@@ -3,21 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lenny Valparis Portfolio</title>
+  <title>Expériences | Lenny Valparis Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="body">
 
- <button class="btn h3 center premier_plan hover-effect" onclick="window.location.href='experience.html','_blank'">Expériences</button>
-
-   <div class="stars"></div>
+  <!-- Décor synthwave -->
+  <div class="scene">
+    <div class="stars"></div>
     <div class="sun"></div>
     <div class="mountains"></div>
     <div class="grid"></div>
-    <h1 class="h1 premier_plan">Lenny Valparis</h1>
-    <script src="script.js"></script>
+  </div>
+
+  <!-- Barre de menu -->
+  <header class="navbar">
+    <a href="index.html" class="logo">LENNY VALPARIS</a>
+    <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+    <nav>
+      <a href="informations.html">Informations</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expériences</a>
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="h2 page-title">Expériences</h1>
+    <div class="cards">
+      <div class="card">
+        <h3>Formation</h3>
+        <p class="meta">Gaming Campus · Lyon</p>
+        <p>à remplir</p>
+      </div>
+      <div class="card">
+        <h3>Intitulé du poste</h3>
+        <p class="meta">Entreprise · Ville · Période</p>
+        <ul>
+          <li>Mission 1</li>
+          <li>Mission 2</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="center">
+    <p class="h3">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-<footer class="center">
-  <p class="h4">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
-</footer>
 </html>

@@ -3,19 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lenny Valparis Portfolio</title>
+  <title>Shoot'em up | Lenny Valparis Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="body">
-  <button class="btn h2 center premier_plan hover-effect" onclick="window.location.href='index.html','_blank'">Menu</button>
-  <div class="stars"></div>
+
+  <!-- Décor synthwave -->
+  <div class="scene">
+    <div class="stars"></div>
     <div class="sun"></div>
     <div class="mountains"></div>
     <div class="grid"></div>
-    <h1 class="title center h1 premier_plan">Lenny Valparis</h1>
-    <script src="script.js"></script>
+  </div>
+
+  <!-- Barre de menu -->
+  <header class="navbar">
+    <a href="index.html" class="logo">LENNY VALPARIS</a>
+    <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+    <nav>
+      <a href="informations.html">Informations</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expériences</a>
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="h2 page-title">Shoot'em up</h1>
+
+    <!-- Zone texte -->
+    <section class="block">
+      <h2>Présentation</h2>
+      <p>Déscription du projet...</p>
+    </section>
+
+    <!-- Zone images -->
+    <section class="block">
+      <h2>Captures</h2>
+      <div class="gallery">
+        <img src="images/shootemup-1.png" alt="Capture 1 de Shoot'em up">
+        <img src="images/shootemup-2.png" alt="Capture 2 de Shoot'em up">
+      </div>
+    </section>
+
+    <!-- Zone vidéo -->
+    <section class="block">
+      <h2>Démo vidéo</h2>
+      <!-- Option A : vidéo placée dans le dossier videos/ -->
+      <video class="media" controls>
+        <source src="videos/shootemup.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <a href="index.html#projets" class="btn">&larr; Retour aux projets</a>
+  </main>
+
+  <footer class="center">
+    <p class="h3">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-<footer class="center">
-  <p class="h2">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
-</footer>
 </html>
