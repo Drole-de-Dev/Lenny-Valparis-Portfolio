@@ -3,23 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lenny Valparis Portfolio</title>
+  <title>Informations | Lenny Valparis Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1 class="title center">Lenny Valparis</h1>
-  <div class="info">
-    <h2 class="subtitle">Informations</h2>
-    <ul>
-      <li>Ville: Lyon</li>
-      <br>
-      <li>Profession: Étudiant en informatique</li>
-      <br>
-      <li>École: Gaming Campus</li>
-    </ul>
+<body class="body">
+
+  <!-- Décor synthwave -->
+  <div class="scene">
+    <div class="stars"></div>
+    <div class="sun"></div>
+    <div class="mountains"></div>
+    <div class="grid"></div>
   </div>
+
+  <!-- Barre de menu -->
+  <header class="navbar">
+    <a href="index.html" class="logo">LENNY VALPARIS</a>
+    <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+    <nav>
+      <a href="informations.html">Informations</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expériences</a>
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="h2 page-title">Informations</h1>
+    <div class="cards">
+      <div class="card"><h3>Ville</h3><p>Lyon</p></div>
+      <div class="card"><h3>Profession</h3><p>Étudiant en informatique</p></div>
+      <div class="card"><h3>École</h3><p>Gaming Campus</p></div>
+    </div>
+  </main>
+
+  <footer class="center">
+    <p class="h3">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-<footer class="center">
-  <p>&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
-</footer>
 </html>

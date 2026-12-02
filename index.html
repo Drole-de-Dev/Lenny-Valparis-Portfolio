@@ -3,42 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lenny Valparis Portfolio</title>
+  <title>Accueil | Lenny Valparis Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1 class="title center">Lenny Valparis</h1>
-  <div class="info">
-  <h2 class="subtitle"><a href="informations.html" class="hover-effect" target="_blank">Informations</a></h2>
+<body class="body">
+
+  <!-- Décor synthwave -->
+  <div class="scene">
+    <div class="stars"></div>
+    <div class="sun"></div>
+    <div class="mountains"></div>
+    <div class="grid"></div>
   </div>
-  <div class="competences">
-  <h2 class="subtitle"><a href="skills.html" class="hover-effect" target="_blank">Compétences</a></h2>
-    <ul>
-      <li>Langages de programmation: C++, HTML, CSS</li>
-    </ul>
-    </div>
-    <div class="projects">
-  <h2 class="subtitle">Projets</h2>
-    <ul>
-      <li class="project-link LeftProject"><a href="project1.html" class="hover-effect" target="_blank">Shoot'em up</a></li>
-      <br>
-      <li class="project-link RightProject"><a href="project2.html" class="hover-effect" target="_blank">Portfolio</a></li>
-    </ul>
-  </div>
-  <div class="contact">
-  <h2 class="subtitle">Contact</h2>
-    <a class="hover-effect" href="mailto:lvalparis@gaming.tech" target="_blank">Email</a>
-    <br>
-    <a class="hover-effect" href="https://www.linkedin.com/in/lenny-valparis-7824a8389/" target="_blank">LinkedIn</a>
-    <br>
-    <a class="hover-effect" href="https://github.com/lvalparis-jpg" target="_blank">GitHub</a>
-    <br>
-    <a class="hover-effect" href="cv.pdf" target="_blank">CV</a>
-  </div>
-  <div>
-    <footer class="center">
-      <p>&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
-    </footer>
-  </div>
+
+  <!-- Barre de menu -->
+  <header class="navbar">
+    <a href="index.html" class="logo">LENNY VALPARIS</a>
+    <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+    <nav>
+      <a href="informations.html">Informations</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expériences</a>
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Zone d'accueil -->
+    <section class="hero">
+      <h1 class="h1">Lenny Valparis</h1>
+      <p class="tagline">Étudiant en informatique · Gaming Campus · Lyon</p>
+      <a href="#projets" class="scroll-hint">Voir mes projets<span>&darr;</span></a>
+    </section>
+
+    <!-- Zone projets -->
+    <section id="projets" class="zone projects-zone">
+      <h2 class="h2 section-title">Projets</h2>
+
+      <!-- LeftProject / RightProject -->
+      <article class="project LeftProject">
+        <div class="project-tab">Shoot'em up</div>
+        <div class="project-body">
+          <img src="images/shootemup.png" alt="Capture du Shoot'em up">
+          <div class="project-text">
+            <p>shoot'em up</p>
+            <a href="project1.html" class="btn">Voir le projet</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project RightProject">
+        <div class="project-tab">Portfolio</div>
+        <div class="project-body">
+          <img src="images/portfolio.png" alt="Capture du portfolio">
+          <div class="project-text">
+            <p>Mon portfolio en HTML, CSS et JavaScript, au thème synthwave.</p>
+            <a href="project2.html" class="btn">Voir le projet</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project LeftProject">
+        <div class="project-tab">Pathfinding</div>
+        <div class="project-body">
+          <img src="images/pathfinding.png" alt="Capture du Pathfinding">
+          <div class="project-text">
+            <p>projet de recherche de chemin.</p>
+            <a href="project3.html" class="btn">Voir le projet</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact" class="zone contact-zone">
+      <h2 class="h2 section-title">Contact</h2>
+      <div class="row_Center_Contact">
+        <a class="btn" href="mailto:lvalparis@gaming.tech">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/lenny-valparis-7824a8389/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/lvalparis-jpg" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="cv.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="center">
+    <p class="h3">&copy; 2026 Lenny Valparis. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
